@@ -1,0 +1,278 @@
+{
+ "base": "C:\\Users\\Givanildo\\OneDrive - Amigos do Bem\\CATIMBAU 2025 - Biblioteca de Mídia 2025 - Marketing Catimbau\\11_NOVEMBRO26\\222_PRESTAÇÃO_DE_CONTAS_ELECTROLUX",
+ "tremido": "C:\\Users\\GIVANI~1\\AppData\\Local\\Temp\\claude\\3008bd3b1eb2af10\\b5f8ef6f-11b9-433f-a8c9-e555656444f2\\scratchpad\\tremido.json",
+ "cor": {
+  "modo": "basico",
+  "alvo": 0.48
+ },
+ "saida": "C:\\Users\\Givanildo\\AppData\\Local\\Temp\\claude\\3008bd3b1eb2af10\\b5f8ef6f-11b9-433f-a8c9-e555656444f2\\scratchpad\\electrolux_v8.mp4",
+ "fade_in": 0.3,
+ "fade_out": 0.8,
+ "video": [
+  {
+   "src": "01_CENAS_DA_EMPRESA\\MVI_0018.MP4",
+   "dur": 3.6,
+   "mov": "in",
+   "amt": 0.03,
+   "externa": true,
+   "basico": {
+    "sombras": 0.42,
+    "pretos": -0.012,
+    "contraste": 0.16,
+    "pivo": 0.3,
+    "saturacao": 0.93
+   },
+   "in": 7.0
+  },
+  {
+   "src": "02_APOIO_GENERICO\\MVI_0003.MP4",
+   "dur": 2.9,
+   "mov": "in",
+   "amt": 0.04,
+   "externa": true,
+   "in": 0.5,
+   "basico": {
+    "sombras": 0.25,
+    "pretos": -0.02
+   },
+   "estabilizar": true,
+   "suavidade": 40
+  },
+  {
+   "src": "01_CENAS_DA_EMPRESA\\MVI_0018.MP4",
+   "dur": 2.4,
+   "mov": "in",
+   "amt": 0.03,
+   "externa": true,
+   "basico": {
+    "sombras": 0.42,
+    "pretos": -0.012,
+    "contraste": 0.16,
+    "pivo": 0.3,
+    "saturacao": 0.93
+   },
+   "in": 13.5
+  },
+  {
+   "src": "01_CENAS_DA_EMPRESA\\MVI_0022.MP4",
+   "dur": 3.0,
+   "mov": "right",
+   "amt": 0.04,
+   "externa": true,
+   "in": 2.5,
+   "estabilizar": true,
+   "suavidade": 40,
+   "enquadre": {
+    "zoom": 1.35,
+    "x": 0.5,
+    "y": 0.16
+   },
+   "basico": {
+    "verde_seco": 1.0
+   }
+  },
+  {
+   "src": "01_CENAS_DA_EMPRESA\\MVI_0018.MP4",
+   "dur": 3.6,
+   "mov": "in",
+   "amt": 0.03,
+   "externa": true,
+   "basico": {
+    "sombras": 0.42,
+    "pretos": -0.012,
+    "contraste": 0.16,
+    "pivo": 0.3,
+    "saturacao": 0.93
+   },
+   "in": 15.9
+  },
+  {
+   "src": "01_CENAS_DA_EMPRESA\\MVI_0014.MP4",
+   "dur": 3.0,
+   "mov": "in",
+   "amt": 0.04,
+   "externa": true,
+   "estabilizar": true,
+   "suavidade": 45,
+   "in": 2.0
+  },
+  {
+   "src": "01_CENAS_DA_EMPRESA\\MVI_0018.MP4",
+   "dur": 2.4,
+   "mov": "in",
+   "amt": 0.03,
+   "externa": true,
+   "basico": {
+    "sombras": 0.42,
+    "pretos": -0.012,
+    "contraste": 0.16,
+    "pivo": 0.3,
+    "saturacao": 0.93
+   },
+   "in": 22.5
+  },
+  {
+   "src": "01_CENAS_DA_EMPRESA\\MVI_0023.MP4",
+   "dur": 1.8,
+   "mov": "in",
+   "amt": 0.04,
+   "externa": true,
+   "in": 9.4,
+   "estabilizar": true,
+   "suavidade": 40
+  },
+  {
+   "src": "01_CENAS_DA_EMPRESA\\MVI_0037.MP4",
+   "dur": 1.8,
+   "mov": "none",
+   "amt": 0.04,
+   "externa": true,
+   "estabilizar": true,
+   "suavidade": 40,
+   "ignorar_checagem": true,
+   "in": 1.0
+  },
+  {
+   "src": "01_CENAS_DA_EMPRESA\\MVI_0018.MP4",
+   "dur": 3.8,
+   "mov": "in",
+   "amt": 0.03,
+   "externa": true,
+   "basico": {
+    "sombras": 0.42,
+    "pretos": -0.012,
+    "contraste": 0.16,
+    "pivo": 0.3,
+    "saturacao": 0.93
+   },
+   "in": 28.5
+  },
+  {
+   "src": "01_CENAS_DA_EMPRESA\\MVI_0015.MP4",
+   "dur": 1.1,
+   "mov": "none",
+   "amt": 0.03,
+   "externa": true,
+   "in": 2.0,
+   "estabilizar": true,
+   "suavidade": 40
+  },
+  {
+   "src": "01_CENAS_DA_EMPRESA\\MVI_0016.MP4",
+   "dur": 0.75,
+   "mov": "none",
+   "amt": 0.03,
+   "externa": true,
+   "in": 0.25,
+   "estabilizar": true,
+   "suavidade": 40
+  },
+  {
+   "src": "01_CENAS_DA_EMPRESA\\MVI_0018.MP4",
+   "dur": 3.95,
+   "mov": "in",
+   "amt": 0.03,
+   "externa": true,
+   "basico": {
+    "sombras": 0.42,
+    "pretos": -0.012,
+    "contraste": 0.16,
+    "pivo": 0.3,
+    "saturacao": 0.93
+   },
+   "in": 34.15
+  },
+  {
+   "src": "01_CENAS_DA_EMPRESA\\MVI_0032.MP4",
+   "dur": 2.2,
+   "mov": "in",
+   "amt": 0.04,
+   "externa": true,
+   "in": 2.0,
+   "estabilizar": true,
+   "suavidade": 40
+  },
+  {
+   "src": "01_CENAS_DA_EMPRESA\\MVI_0034.MP4",
+   "in": 34.5,
+   "dur": 3.6,
+   "vel": 2.0,
+   "mov": "in",
+   "amt": 0.04,
+   "externa": true,
+   "estabilizar": true,
+   "suavidade": 40
+  },
+  {
+   "png": "C:\\Users\\Givanildo\\AppData\\Local\\Temp\\claude\\3008bd3b1eb2af10\\b5f8ef6f-11b9-433f-a8c9-e555656444f2\\scratchpad\\assets\\cartela_branca_1.png",
+   "dur": 2.8,
+   "trans": "dissolve",
+   "td": 1.0
+  },
+  {
+   "png": "C:\\Users\\Givanildo\\AppData\\Local\\Temp\\claude\\3008bd3b1eb2af10\\b5f8ef6f-11b9-433f-a8c9-e555656444f2\\scratchpad\\assets\\cartela_branca_2.png",
+   "dur": 2.6,
+   "trans": "dissolve",
+   "td": 0.6
+  }
+ ],
+ "audio": [
+  {
+   "src": "01_CENAS_DA_EMPRESA\\MVI_0018.MP4",
+   "at": 0.0,
+   "dur": 8.9,
+   "vol": 1.9,
+   "fi": 0.05,
+   "fo": 0.3,
+   "in": 7.0,
+   "comp": true
+  },
+  {
+   "src": "01_CENAS_DA_EMPRESA\\MVI_0018.MP4",
+   "at": 11.9,
+   "dur": 27.7,
+   "vol": 1.9,
+   "fi": 0.1,
+   "fo": 0.35,
+   "in": 15.9,
+   "comp": true
+  },
+  {
+   "src": "01_CENAS_DA_EMPRESA\\MVI_0022.MP4",
+   "at": 8.9,
+   "dur": 3.0,
+   "vol": 0.2,
+   "in": 2.5
+  }
+ ],
+ "musica": {
+  "src": "C:\\Users\\Givanildo\\AppData\\Local\\Temp\\claude\\3008bd3b1eb2af10\\b5f8ef6f-11b9-433f-a8c9-e555656444f2\\scratchpad\\trilhas\\L_baiao_bachiado.mp3",
+  "at": 0,
+  "vol": 0.32,
+  "fi": 0.05,
+  "fo": 1.5,
+  "abaixar": [
+   [
+    0.0,
+    8.7
+   ],
+   [
+    12.1,
+    39.4
+   ]
+  ],
+  "nivel": 0.28,
+  "rampa": 0.5,
+  "in": 0.75
+ },
+ "overlays": [
+  {
+   "png": "C:\\Users\\Givanildo\\AppData\\Local\\Temp\\claude\\3008bd3b1eb2af10\\b5f8ef6f-11b9-433f-a8c9-e555656444f2\\scratchpad\\assets\\letreiro_sandra.png",
+   "at": 0.4,
+   "dur": 3.0,
+   "fi": 0.4,
+   "fo": 0.4
+  }
+ ],
+ "lufs": -14
+}
