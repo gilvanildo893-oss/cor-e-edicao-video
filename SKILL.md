@@ -21,6 +21,7 @@ Tudo o que foi aprendido, testado e aprovado (ou reprovado) em cor e edição no
 
 | Preciso de… | Leia |
 |---|---|
+| **Decidir qual é a melhor cor para o vídeo** (diagnóstico, matriz peça → cor, color script, ética, celular, ficha de recomendação) | `references/escolher_cor.md` |
 | Corrigir cor de LOG, pele, céu, verde do sertão, janelas, igualar cenas | `references/cor.md` |
 | Montar/cortar: gancho, ordem, ritmo, cobertura, escolha de take, final | `references/edicao.md` |
 | Trilha, efeitos, voz, ambiente, ducking, loudness | `references/som.md` |
@@ -35,7 +36,7 @@ Tudo o que foi aprendido, testado e aprovado (ou reprovado) em cor e edição no
 1. **Analisar o bruto:** transcrever (faster-whisper local, `scripts/palavras.py`), folhas de contato, medir luz/nitidez/tremor (`scripts/tremido.py`, `scripts/medir_nitidez.py`). Ficha de recomendação → aprovação.
 2. **Escolher os takes:** miolo do clipe (nunca os 1,5 s iniciais nem o último 1 s), momento nítido e com luz no rosto, criança sorrindo tem prioridade. Grade não salva quadro ruim.
 3. **Montar** (`scripts/montar.py` com roteiro JSON, ou um script dedicado como `exemplos/montar_reels_susuarana_v28.py`): cobertura ≤ 3,5 s, ordem real dos acontecimentos, cobertura sobre as falas.
-4. **Cor:** LUT técnica/base aprovada em todas as cenas → igualação por cena (`scripts/igualar_cenas/`) → janelas na pessoa se precisar → conferir folha lado a lado e escopos (`scripts/escopos.py`).
+4. **Cor:** decidir a direção antes (`references/escolher_cor.md` + `scripts/diagnostico_cor.py`, ficha de cor para ela aprovar) → LUT técnica/base aprovada em todas as cenas → igualação por cena (`scripts/igualar_cenas/`) → janelas na pessoa se precisar → conferir folha lado a lado e escopos (`scripts/escopos.py`).
 5. **Som:** falas limpas e audíveis, trilha de ação sem fala / calma sob fala com cross-fade, efeito diferente em cada corte, ambiente real, ducking, −14 LUFS.
 6. **Conferir antes de mandar:** transcrever o áudio final (as falas certas estão lá? nenhuma fala proibida?), folha de quadros dos cortes, duração, último quadro.
 7. **Prévia** → ajustes → aprovação → **VÍDEO_FINAL_BAIXA / VÍDEO_FINAL_ALTA** conforme ela pedir.

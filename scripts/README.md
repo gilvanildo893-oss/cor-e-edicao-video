@@ -11,6 +11,7 @@ Python 3 + numpy (+ scipy, Pillow, OpenCV onde indicado) e ffmpeg/ffprobe no PAT
 | `janelas.py` | Janelas: `elipse`, `gradiente`, `qualificar` (luz/croma, `sem_quente`), `ajustar` (gama, altas, `pele_altas`, cor, contraste local), `trackear`, `mascara_video` |
 | `nos_grade.py <config.json>` | Aplica o grade nó a nó num quadro e gera a folha de cada nó |
 | `render_grade.py <config> <saida> [largura] [crf]` | Renderiza o take inteiro com janelas rastreadas (TrackerMIL), 6 processos |
+| `diagnostico_cor.py [--lut base.cube] video1 [video2…]` | Mede luz, estouro, pretos, temperatura, saturação, tons pele/terra, paleta e nitidez de cada cena e sugere a direção de cor |
 | `escopos.py saida.png img1 [img2…]` | Waveform + vectorscope lado a lado |
 | `teste_cor_avancada.py src t saida` | Comparativo de variações num quadro |
 | `medir_cenas.py` | Luz e cor média das cenas |
