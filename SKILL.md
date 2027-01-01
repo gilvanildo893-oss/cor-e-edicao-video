@@ -15,7 +15,8 @@ Tudo o que foi aprendido, testado e aprovado (ou reprovado) em cor e edição no
 4. **Prévia rápida para aprovar; qualidade máxima só depois do ok.** Cada prévia nova substitui a anterior (apagar a velha). Só a versão aprovada fica.
 5. **Arte nova (capa, cartela, letreiro) vai como imagem para aprovar antes do render.**
 6. **Mostrar, não descrever:** antes/depois, folhas de quadros, a cena candidata como imagem quando ela descreve uma cena ("traga ela aqui para eu ver").
-7. Quando ela perguntar "por quê", explique a escolha (cor, trilha, corte) pelo objetivo da peça.
+7. **Nunca cortar fala no meio:** entra no começo da frase, sai no fim da ideia, mesmo que o vídeo passe da duração (avise). Só a imagem corta no meio da fala.
+8. Quando ela perguntar "por quê", explique a escolha (cor, trilha, corte) pelo objetivo da peça.
 
 ## Mapa da skill
 
@@ -23,6 +24,7 @@ Tudo o que foi aprendido, testado e aprovado (ou reprovado) em cor e edição no
 |---|---|
 | **Decidir qual é a melhor cor para o vídeo** (diagnóstico, matriz peça → cor, color script, ética, celular, ficha de recomendação) | `references/escolher_cor.md` |
 | Corrigir cor de LOG, pele, céu, verde do sertão, janelas, igualar cenas | `references/cor.md` |
+| **Estilo Amigos do Bem** (o que cada tipo de vídeo e foto busca passar, linguagem do Instagram) e **regra de corte de fala** | `references/estilo_amigos_do_bem.md` |
 | Montar/cortar: gancho, ordem, ritmo, cobertura, escolha de take, final | `references/edicao.md` |
 | Trilha, efeitos, voz, ambiente, ducking, loudness | `references/som.md` |
 | Prévia, exportação ALTA/BAIXA, nomes, pastas, passagem de projeto | `references/entrega.md` |
@@ -38,7 +40,7 @@ Tudo o que foi aprendido, testado e aprovado (ou reprovado) em cor e edição no
 3. **Montar** (`scripts/montar.py` com roteiro JSON, ou um script dedicado como `exemplos/montar_reels_susuarana_v28.py`): cobertura ≤ 3,5 s, ordem real dos acontecimentos, cobertura sobre as falas.
 4. **Cor:** decidir a direção antes (`references/escolher_cor.md` + `scripts/diagnostico_cor.py`, ficha de cor para ela aprovar) → LUT técnica/base aprovada em todas as cenas → igualação por cena (`scripts/igualar_cenas/`) → janelas na pessoa se precisar → conferir folha lado a lado e escopos (`scripts/escopos.py`).
 5. **Som:** falas limpas e audíveis, trilha de ação sem fala / calma sob fala com cross-fade, efeito diferente em cada corte, ambiente real, ducking, −14 LUFS.
-6. **Conferir antes de mandar:** transcrever o áudio final (as falas certas estão lá? nenhuma fala proibida?), folha de quadros dos cortes, duração, último quadro.
+6. **Conferir antes de mandar:** rodar `scripts/conferir_falas.py` (nenhuma fala cortada no meio da palavra ou da frase — obrigatório), transcrever o áudio final (as falas certas estão lá? nenhuma fala proibida?), folha de quadros dos cortes, duração, último quadro.
 7. **Prévia** → ajustes → aprovação → **VÍDEO_FINAL_BAIXA / VÍDEO_FINAL_ALTA** conforme ela pedir.
 
 ## Regras de cor em uma tela (detalhes em `references/cor.md`)

@@ -35,6 +35,7 @@ Teoria completa e o modelo da ficha: `ESTUDO_EDICAO_VIDEO.md`. Aqui, o que ela a
 
 ## 5. Fala
 
+- **Regra nº 1: frase inteira sempre.** Ela reprovou fala cortada no meio ("perde o contexto e fica muito feio"). Passo a passo em `estilo_amigos_do_bem.md` §5; checar com `scripts/conferir_falas.py` antes de mandar.
 - Depoimento sem jump cut nem interpolação (minterpolate ficou "muito estranho"); emenda coberta por cobertura.
 - Cortar hesitações ("ã") — transcreva o trecho isolado; se o Whisper não acha palavra, é hesitação.
 - Fala fraca/incompleta/indesejada sai ("não gosto dessa fala ganhar presente"); buscar fala mais impactante transcrevendo o take todo. Falas de terceiros duvidosas: mande versões com e sem.
